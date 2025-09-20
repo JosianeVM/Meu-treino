@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino A</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Treino A</h1>
+        <p>Pernas e Glúteos</p>
+    </header>
+
+    <main class="container-treino">
+        
+        <div class="exercicio-card">
+            <h2>Flexora Deitado</h2>
+            <p>Séries e Repetições: 4 x 10</p>
+            <div class="image-container">
+                <img src="https://image.tuasaude.com/media/article/hz/mb/mesa-flexora_75623.gif?width=686&height=487" alt="">
+            </div>
+                 <h3>Para que serve?</h3>
+            <p>Fortalece a parte posterior da coxa (isquiotibiais) e os glúteos, melhorando a força e o contorno.</p>
+            <h3>Dicas de Ouro</h3>
+            <ul>
+                <li>Mantenha o abdômen contraído para estabilizar o tronco.</li>
+                <li>Controle o movimento de subida e descida, sem dar trancos.</li>
+            </ul>
+            <button class="btn-concluido">Feito!</button>
+        </div>
+
+        <div class="exercicio-card">
+            <h2>Flexora Sentado</h2>
+            <p>Séries e Repetições: 4 x 12</p>
+            <div class="image-container">
+                <img src="https://www.hipertrofia.org/blog/wp-content/uploads/2024/12/cadeira-flexora.gif" alt="">
+            </div>
+            <h3>Para que serve?</h3>
+            <p>Trabalha os isquiotibiais de forma isolada, contribuindo para a definição muscular.</p>
+            <h3>Dicas de Ouro</h3>
+            <ul>
+                <li>Ajuste o banco para que os joelhos fiquem alinhados com o eixo da máquina.</li>
+                <li>Mantenha a cabeça e a coluna apoiadas no encosto.</li>
+            </ul>
+            <button class="btn-concluido">Feito!</button>
+        </div>
+        
+        <div class="exercicio-card">
+    <h2>Gluteos Pontes</h2>
+    <p>Séries e Repetições: 4 x 10</p>
+    <div class="image-container">
+      <img src="https://www.mundoboaforma.com.br/wp-content/uploads/2020/11/ponte-para-gluteos-1.gif" alt="">
+    </div>
+    <h3>Para que serve?</h3>
+    <p>Excelente para fortalecer os glúteos de forma isolada, além de ativar a parte posterior da coxa e a estabilidade do quadril.</p>
+    <h3>Dicas de Ouro</h3>
+    <ul>
+        <li>Suba o quadril até formar uma linha reta com o corpo, e contraia os glúteos no topo do movimento.</li>
+        <li>Não deixe o quadril cair no chão entre as repetições, mantenha a tensão muscular.</li>
+    </ul>
+    <button class="btn-concluido">Feito!</button>
+</div>
+
+        <div class="exercicio-card">
+            <h2>Abdutora</h2>
+            <p>Séries e Repetições: 4 x 12</p>
+            <div class="image-container">
+                <img src="https://www.hipertrofia.org/blog/wp-content/uploads/2024/09/lever-seated-hip-abduction.gif" alt="">
+            </div>
+            <h3>Para que serve?</h3>
+            <p>Fortalece os músculos do lado externo das coxas (glúteo médio), essenciais para estabilidade e contorno.</p>
+            <h3>Dicas de Ouro</h3>
+            <ul>
+                <li>Mantenha a postura ereta e o abdômen contraído.</li>
+                <li>Evite usar o impulso. O movimento deve ser controlado e focado no músculo.</li>
+            </ul>
+            <button class="btn-concluido">Feito!</button>
+        </div>
+
+        <div class="exercicio-card">
+            <h2>Agachamento Sumô</h2>
+            <p>Séries e Repetições: 4 x 12</p>
+            <div class="image-container">
+                <img src="https://i.pinimg.com/originals/2b/7d/97/2b7d9756a13784a67c2ece7d9980b6a9.gif" alt="">
+            </div>
+            <h3>Para que serve?</h3>
+            <p>Ótimo para trabalhar a parte interna das coxas e os glúteos de forma mais intensa.</p>
+            <h3>Dicas de Ouro</h3>
+            <ul>
+                <li>Mantenha as costas retas e o peito aberto.</li>
+                <li>Os joelhos devem apontar para a direção dos pés durante o agachamento.</li>
+            </ul>
+            <button class="btn-concluido">Feito!</button>
+        </div>
+
+        <div class="exercicio-card">
+            <h2>Panturrilha Leg Press</h2>
+            <p>Séries e Repetições: 4 x 12</p>
+            <div class="image-container">
+                <img src="https://i.pinimg.com/originals/28/71/f1/2871f10fe6278aa6e97e134a07faad57.gif" alt="">
+            </div>
+            <h3>Para que serve?</h3>
+            <p>Fortalece o músculo da panturrilha de forma isolada e eficaz.</p>
+            <h3>Dicas de Ouro</h3>
+            <ul>
+                <li>Faça o movimento completo, estendendo e flexionando o máximo que conseguir.</li>
+                <li>Não trave o joelho durante a extensão.</li>
+            </ul>
+            <button class="btn-concluido">Feito!</button>
+        </div>
+
+    </main>
+
+    <a href="index.html" class="btn-voltar">Voltar</a>
+    
+   <script>
+    document.querySelectorAll('.btn-concluido').forEach(button => {
+        button.addEventListener('click', function() {
+            const exercicioCard = this.closest('.exercicio-card');
+            exercicioCard.classList.toggle('exercicio-concluido');
+            
+            if (this.textContent.includes('Feito')) {
+                this.textContent = '';
+            } else {
+                this.textContent = 'Feito!';
+            }
+        });
+    });
+</script>
